@@ -1,7 +1,7 @@
 /*----------------------------------------------------------------
  * CONFIGURATION DU DESIGN (Modifiable)
  *----------------------------------------------------------------*/
-const TEXT_CENTRAL = "Samuel Yvan";
+const TEXT_CENTRAL = "Samuel";
 const TEXTE_PLUIE = "I love you";
 
 const settings = {
